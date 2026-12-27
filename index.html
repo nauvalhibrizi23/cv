@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV Nauval Hibrizi Hakim</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+    <style>
+      html:lang(id) .en {
+        display: none;
+      }
+      html:lang(en) .id {
+        display: none;
+      }
+
+      @keyframes fade-up {
+        from {
+          opacity: 0;
+          transform: translateY(24px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes portrait-float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+      }
+
+      .hero-animate {
+        animation: fade-up 700ms ease-out both;
+      }
+
+      .cv-section.reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition: opacity 650ms ease, transform 650ms ease;
+      }
+
+      .cv-section.reveal.revealed {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .cv-photo {
+        animation: portrait-float 4s ease-in-out infinite;
+        transition: box-shadow 250ms ease, transform 250ms ease;
+      }
+
+      .cv-photo:hover {
+        box-shadow: 0 18px 35px rgba(13, 148, 136, 0.25);
+      }
+
+      header button,
+      a.rounded-full,
+      section a.underline {
+        transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+      }
+
+      header button:hover,
+      a.rounded-full:hover {
+        transform: translateY(-3px);
+      }
+
+      section a.underline:hover {
+        transform: translateX(4px);
+      }
+
+      #proyek div.space-y-5 > div {
+        transition: transform 220ms ease, box-shadow 220ms ease;
+        border-radius: 0.75rem;
+      }
+
+      #proyek div.space-y-5 > div:hover {
+        transform: translateX(6px);
+        box-shadow: -4px 0 0 #14b8a6;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .hero-animate,
+        .cv-photo {
+          animation: none;
+        }
+
+        .cv-section.reveal {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100">
+    <main class="mx-auto max-w-3xl px-5">
+      <header class="flex justify-end gap-2 py-4 text-sm">
+        <button
+          id="lang"
+          class="rounded-full px-5 py-2 font-semibold border border-slate-300 dark:border-slate-600"
+        >
+          English</button
+        ><button
+          id="mode"
+          class="rounded-full px-5 py-2 font-semibold border border-slate-300 dark:border-slate-600"
+        >
+          <span class="id">Ganti tema</span><span class="en">Toggle theme</span>
+        </button>
+      </header>
+      <section
+        class="flex flex-col-reverse gap-6 py-10 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <div>
+          <h1 class="text-4xl font-extrabold sm:text-5xl">Nauval Hibrizi Hakim</h1>
+          <p class="mt-2 text-xl text-teal-600 dark:text-teal-400">
+            Web Developer &amp; Data Enthusiast
+          </p>
+          <p class="mt-4 max-w-prose">
+            <span class="id"
+              >Saya membuat website untuk kebutuhan nyata, dari organisasi kampus sampai usaha
+              servis, dan sedang mendalami pengolahan data.</span
+            ><span class="en"
+              >I build websites for real needs, from a student organisation to a repair business,
+              and I am learning data processing.</span
+            >
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a
+              class="rounded-full px-5 py-2 font-semibold bg-teal-600 text-white"
+              href="https://punya-nauval.vercel.app/"
+              target="_blank"
+              rel="noopener"
+              ><span class="id">Lihat portofolio</span><span class="en">View portfolio</span></a
+            ><a class="rounded-full px-5 py-2 font-semibold border border-teal-600" href="#kontak"
+              ><span class="id">Hubungi saya</span><span class="en">Contact me</span></a
+            >
+          </div>
+        </div>
+        <img
+          src="https://punya-nauval.vercel.app/dist/img/Nauval.png"
+          alt="Nauval Hibrizi Hakim"
+          class="aspect-[2/3] w-40 shrink-0 self-start rounded-md bg-teal-100 object-cover object-top sm:self-center cv-photo"
+          onerror="this.remove()"
+        />
+      </section>
+      <section
+        id="keahlian"
+        class="grid gap-4 border-t border-slate-200 dark:border-slate-700 py-10 md:grid-cols-[11rem_1fr]"
+      >
+        <h2 class="text-xl font-bold text-teal-600 dark:text-teal-400">
+          <span class="id">Keahlian</span><span class="en">Skills</span>
+        </h2>
+        <div class="space-y-5">
+          <p><b>Web:</b> HTML, CSS, JavaScript, Tailwind CSS, Laravel</p>
+          <p><b>Data:</b> PySpark, MongoDB</p>
+        </div>
+      </section>
+      <section
+        id="pengalaman"
+        class="grid gap-4 border-t border-slate-200 dark:border-slate-700 py-10 md:grid-cols-[11rem_1fr]"
+      >
+        <h2 class="text-xl font-bold text-teal-600 dark:text-teal-400">
+          <span class="id">Pengalaman & Pendidikan</span
+          ><span class="en">Experience & Education</span>
+        </h2>
+        <div class="space-y-5">
+          <div>
+            <h3 class="font-semibold">
+              <span class="id">Pendidikan</span><span class="en">Education</span>
+            </h3>
+            <div class="space-y-2 text-slate-600 dark:text-slate-300">
+              <p>
+                Mi Matholiul Falah, Bungo, Wedung, Demak, 2014-2020
+              </p>
+              <p>
+                MTS N5 DEMAK, Bonang, Demak, 2020-2023
+              </p>
+              <p>
+                SMK NU AL - HIDAYAH, Gebog, Kudus, 2023-2025
+              </p>
+              <p>
+                Teknik Informatika, UNISNU Jepara, 2025-2029
+              </p>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-semibold">
+              <span class="id">Organisasi</span><span class="en">Organisations</span>
+            </h3>
+            <div class="space-y-4 text-slate-600 dark:text-slate-300">
+              <div class="space-y-2">
+                <h4 class="font-medium text-slate-800 dark:text-slate-100">Organisasi Sekolah</h4>
+                <p>OSIS         : Departemen Kepramukaan 2024-2025</p>
+                <p>Pramuka      : Pradana 2024-2025</p>
+                <p>IPNU-IPPNU   : Departemen Keagamaan 2023-2024</p>
+              </div>
+              <div class="space-y-2">
+                <h4 class="font-medium text-slate-800 dark:text-slate-100">Organisasi Kampus</h4>
+                <p>HMPSIF : Ketua Divisi 2026-2027</p>
+                <p>Matarna : Kaderisasi 2026-2027</p>
+                <p>BEM F : Penelitian Dan Pengembangan 2026-2027</p>
+                <p>LPM Lensa Media : Ketua Umum 2026-2027</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-semibold">
+              <span class="id">Magang </span><span class="en">Internship</span>
+            </h3>
+            <p class="text-slate-600 dark:text-slate-300">
+              <span class="id">Telkom Kudus, Administrasi, 2025</span>
+              <span class="en">Telkom Kudus, Administration, 2025</span>
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        id="proyek"
+        class="grid gap-4 border-t border-slate-200 dark:border-slate-700 py-10 md:grid-cols-[11rem_1fr]"
+      >
+        <h2 class="text-xl font-bold text-teal-600 dark:text-teal-400">
+          <span class="id">Proyek Unggulan</span><span class="en">Featured Projects</span>
+        </h2>
+        <div class="space-y-5">
+          <div>
+            <h3 class="font-semibold">
+              <a
+                class="underline decoration-teal-500 underline-offset-4"
+                href="https://hmpsif-unisnu.kesug.com/hmpsif-website/"
+                target="_blank"
+                rel="noopener"
+                ><span class="id">Website HMPSIF UNISNU Jepara</span
+                ><span class="en">HMPSIF UNISNU Jepara website</span></a
+              >
+            </h3>
+            <p class="text-slate-600 dark:text-slate-300">
+              <span class="id">Informasi dan kegiatan himpunan mahasiswa Teknik Informatika.</span
+              ><span class="en"
+                >News and activities of the Informatics Engineering student association.</span
+              >
+            </p>
+          </div>
+          <div>
+            <h3 class="font-semibold">
+              <a
+                class="underline decoration-teal-500 underline-offset-4"
+                href="https://sinafazamedika.ct.ws/"
+                target="_blank"
+                rel="noopener"
+                >SiNafaza</a
+              >
+            </h3>
+            <p class="text-slate-600 dark:text-slate-300">
+              <span class="id">Karya lomba berupa website informasi kesehatan.</span
+              ><span class="en">A health information website built for a competition.</span>
+            </p>
+          </div>
+          <div>
+            <h3 class="font-semibold">
+              <a
+                class="underline decoration-teal-500 underline-offset-4"
+                href="https://rumahservis141-ops.github.io/struk_rumahservis/"
+                target="_blank"
+                rel="noopener"
+                ><span class="id">Struk Rumah Servis</span
+                ><span class="en">Rumah Servis receipt</span></a
+              >
+            </h3>
+            <p class="text-slate-600 dark:text-slate-300">
+              <span class="id">Struk untuk pelanggan setelah servis ponsel.</span
+              ><span class="en">Customer receipts after a phone repair.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        id="kontak"
+        class="grid gap-4 border-t border-slate-200 dark:border-slate-700 py-10 md:grid-cols-[11rem_1fr]"
+      >
+        <h2 class="text-xl font-bold text-teal-600 dark:text-teal-400">
+          <span class="id">Kontak</span><span class="en">Contact</span>
+        </h2>
+        <div class="space-y-5">
+          <p class="break-all">
+            Email:
+            <a
+              class="underline underline-offset-4"
+              href="mailto:nauvalhibrizi23@gmail.com"
+              target="_blank"
+              rel="noopener"
+              >nauvalhibrizi23@gmail.com</a
+            >
+          </p>
+          <p>
+            WhatsApp:
+            <a
+              class="underline underline-offset-4"
+              href="https://wa.me/62882008407042"
+              target="_blank"
+              rel="noopener"
+              >+62 882-0084-07042</a
+            >
+          </p>
+          <p>
+            <span class="id">Alamat</span><span class="en">Address</span>: Jl Bungo RT 01 RW 04,
+            Wedung, Demak
+          </p>
+          <p class="flex gap-4">
+            <a
+              class="underline underline-offset-4"
+              href="https://www.youtube.com/@NauvalHakim-23"
+              target="_blank"
+              rel="noopener"
+              >YouTube</a
+            ><a
+              class="underline underline-offset-4"
+              href="https://instagram.com/nauvalhakim07"
+              target="_blank"
+              rel="noopener"
+              >Instagram</a
+            ><a
+              class="underline underline-offset-4"
+              href="https://tiktok.com/@nauval_hakim23"
+              target="_blank"
+              rel="noopener"
+              >TikTok</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+    <script>
+      const r = document.documentElement,
+        l = document.getElementById("lang");
+
+      r.classList.toggle("dark", matchMedia("(prefers-color-scheme: dark)").matches);
+      document.getElementById("mode").onclick = () => r.classList.toggle("dark");
+      l.onclick = () => {
+        r.lang = r.lang === "id" ? "en" : "id";
+        l.textContent = r.lang === "id" ? "English" : "Indonesia";
+      };
+
+      const hero = document.querySelector("main > section");
+      hero?.querySelector("div")?.classList.add("hero-animate");
+      hero?.querySelector("img")?.classList.add("cv-photo");
+
+      const sections = document.querySelectorAll("main > section:not(:first-of-type)");
+      const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      if (reduceMotion) {
+        sections.forEach((section) => section.classList.add("cv-section"));
+      } else {
+        sections.forEach((section) => section.classList.add("cv-section", "reveal"));
+
+        const sectionObserver = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("revealed");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+
+        sections.forEach((section) => sectionObserver.observe(section));
+      }
+    </script>
+  </body>
+</html>
